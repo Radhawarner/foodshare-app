@@ -1,0 +1,6 @@
+{
+  "name": "FoodShare",
+  "description": "FoodShare: Share Food, Save Lives. Connect food donors, NGOs, volunteers, and needy people to reduce food waste and feed those in need.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
